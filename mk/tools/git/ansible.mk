@@ -19,6 +19,6 @@ ansible.cfg:
 	@echo "Deploying Ansible config file."
 	@cp $(FILES_DIR)/ansible/ansible.cfg $(PROJECT_ROOT)
 
-ansible-all: ansible-config ansible-connection ansible-console ansible-doc ansible-galaxy ansible-inventory ansible-playbook ansible-pull ansible-test ansible-vault
+ansible-all: ansible-config ansible-console ansible-doc ansible-galaxy ansible-inventory ansible-playbook ansible-pull ansible-test ansible-vault
 
 # vi:syntax=makefile
